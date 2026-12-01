@@ -9,6 +9,14 @@
   </head>
   <body class="bg-slate-50 text-slate-900 font-['Inter',sans-serif]">
     <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <script type="module">
+      import React from 'https://esm.sh/react@18.3.1'
+      import ReactDOM from 'https://esm.sh/react-dom@18.3.1/client'
+      import App from './App.tsx'
+
+      ReactDOM.createRoot(document.getElementById('root')).render(
+        React.createElement(React.StrictMode, null, React.createElement(App))
+      )
+    </script>
   </body>
 </html>
