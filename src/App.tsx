@@ -5082,3 +5082,4 @@ Rules:
     </div>
   );
 }
+export default App;
